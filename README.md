@@ -1,6 +1,7 @@
-:octocat: I'm Father & Web Developer, self-taught.\
-:point_right: [My work](https://crud-bmvc.com)
+:octocat: I'm Father & Full-Stack Developer, self-taught.\
 :point_right: [My Curriculum Vitae](https://crud-bmvc.com/team/mario-de-lima)
+
+:point_right: [My Work](https://crud-bmvc.com)
 
 <div style="display: inline_block;">
   <a href="https://github.com/mariodelimadobr/dev.html" target="_blank"><img align="center" alt="Works Mario in HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"></a>

@@ -1,6 +1,6 @@
 # Mário de Lima
 
-:octocat: Full-Stack Developer
+## Full-Stack Developer
 
 :point_right: [My Curriculum Vitae](https://crud-bmvc.com/team/mario-de-lima)
 

@@ -1,7 +1,7 @@
 # Mário de Lima
-**Full-Stack Developer**
+## Full-Stack Developer
 
-:point_right: [Curriculum Vitae](https://crud-bmvc.com/team/mario-de-lima) &nbsp;|&nbsp; [Portfolio](https://crud-bmvc.com)
+:scroll: [Curriculum Vitae](https://crud-bmvc.com/team/mario-de-lima)
 
 ---
 
@@ -13,7 +13,7 @@
 
 ---
 
-### My Skills
+### Skills
 
 <div>
   <a href="https://github.com/mariodelimadobr/dev.html" target="_blank"><img align="center" alt="HTML" height="32" width="38" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"></a>
@@ -34,12 +34,13 @@
 
 ---
 
-### My Contacts
+### Contacts
 
 <div>
+  <a href="https://wa.me/393759358783" target="_blank"><img src="https://img.shields.io/badge/-WhatsApp-%2325D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="https://www.linkedin.com/in/mariodelimadobr" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.facebook.com/mariodelimadobr/" target="_blank"><img src="https://img.shields.io/badge/-Facebook-%230077B5?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
   <a href="https://instagram.com/mariodelimadobr" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.linkedin.com/in/mariodelimadobr" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <!--
   <a href="https://www.youtube.com/channel/UCjL37uVB6HnxjpJp74EhoLA" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.twitch.tv/mariodelimadobr" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch"></a>

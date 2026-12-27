@@ -1,9 +1,19 @@
-:octocat: I'm Father & Full-Stack Developer, self-taught.\
+# Mário de Lima
+
+:octocat: Full-Stack Developer
+
 :point_right: [My Curriculum Vitae](https://crud-bmvc.com/team/mario-de-lima)
 
 :point_right: [My Work](https://crud-bmvc.com)
 
+---
+
 <div>
+  <h3>📊 GitHub Stats & Portfolio</h3>
+    <a href="https://crud-bmvc.com/github/mariodelimadobr" target="_blank">
+    <img src="https://img.shields.io/badge/Full_Dashboard-crud--bmvc.com-282A36?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Dashboard - CRUD-BMVC" />
+  </a>
+<h2>Skiils</h2>
   <a href="https://github.com/mariodelimadobr/dev.html" target="_blank"><img align="center" alt="Works Mario in HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"></a>
   <a href="https://github.com/mariodelimadobr/dev.css" target="_blank"><img align="center" alt="Works Mario in CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"></a>
   <a href="https://github.com/mariodelimadobr/bootstrap" target="_blank"><img align="center" alt="Works Mario in Bootstrap" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg"></a>
@@ -32,17 +42,17 @@
   -->
 </div>
 
----
+<!--
 
-<div align="center">
+<div>
   <a href="https://github.com/mariodelimadobr">
     <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariodelimadobr&layout=compact&langs_count=7&theme=dracula" alt="Top Langs" />
     <img height="180" src="https://github-readme-stats.vercel.app/api?username=mariodelimadobr&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" alt="GitHub Stats" />
   </a>
 </div>
 
----
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/mariodelimadobr/mariodelimadobr/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </div>
+
+-->

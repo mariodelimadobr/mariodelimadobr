@@ -1,15 +1,10 @@
 # Mário de Lima
-## Full-Stack Developer
+
+> Full-Stack Developer
 
 :scroll: [Curriculum Vitae](https://crud-bmvc.com/team/mario-de-lima)
 
----
-
-### Portfolio & Stats
-
-<a href="https://crud-bmvc.com/github/mariodelimadobr" target="_blank">
-  <img src="https://img.shields.io/badge/Full_Dashboard-crud--bmvc.com-282A36?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Dashboard - CRUD-BMVC" />
-</a>
+:abacus: [Portfolio](https://crud-bmvc.com/github/mariodelimadobr)
 
 ---
 
@@ -41,21 +36,6 @@
   <a href="https://www.linkedin.com/in/mariodelimadobr" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.facebook.com/mariodelimadobr/" target="_blank"><img src="https://img.shields.io/badge/-Facebook-%230077B5?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
   <a href="https://instagram.com/mariodelimadobr" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <!--
   <a href="https://www.youtube.com/channel/UCjL37uVB6HnxjpJp74EhoLA" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.twitch.tv/mariodelimadobr" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch"></a>
-  -->
 </div>
-
-<!--
-<div>
-  <a href="https://github.com/mariodelimadobr">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariodelimadobr&layout=compact&langs_count=7&theme=dracula" alt="Top Langs" />
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=mariodelimadobr&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/mariodelimadobr/mariodelimadobr/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-</div>
--->

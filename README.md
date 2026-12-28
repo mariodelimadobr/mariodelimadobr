@@ -2,7 +2,7 @@
 
 > Full-Stack Developer
 
-:scroll: [Curriculum Vitae](https://crud-bmvc.com/team/mario-de-lima)
+:scroll: [Curriculum Vitae](https://crud-bmvc.com/curriculum/mario-de-lima)
 
 :abacus: [Portfolio](https://crud-bmvc.com/github/mariodelimadobr)
 
